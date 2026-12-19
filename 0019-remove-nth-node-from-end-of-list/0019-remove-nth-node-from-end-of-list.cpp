@@ -14,25 +14,16 @@ public:
         if(head==NULL){
             return NULL;
         }
-         int count=0;
-         ListNode* temp=head;
-         while(temp!=NULL){
-            count++;
-            temp=temp->next;
-         }
-         ListNode* curr=head;
-         ListNode* prev=NULL;
-         count-=n;
-         if(count==0) return head->next;
-        
-        cout<<"count ="<<count<<"\n";
-         while(count--){
-            prev=curr;
-            curr=curr->next;
-         }
-         prev->next=curr->next;
-         return head;
-         
+       ListNode* slow=head;
+       ListNode* fast=head;
+       while(n-- >0) fast=fast->next;
+       if(fast==NULL) return head->next;
+       while(fast->next!=NULL){
+        slow=slow->next;
+        fast=fast->next;
+       }
+       slow->next=slow->next->next;
+       return head;
          
     }
 };
