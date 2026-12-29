@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/akshitkala/leetcode-practise/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/akshitkala/leetcode-practise/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/akshitkala/leetcode-practise/tree/master/0128-longest-consecutive-sequence) |
+| [0138-copy-list-with-random-pointer](https://github.com/akshitkala/leetcode-practise/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/akshitkala/leetcode-practise/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/akshitkala/leetcode-practise/tree/master/0160-intersection-of-two-linked-lists) |
 | [0202-happy-number](https://github.com/akshitkala/leetcode-practise/tree/master/0202-happy-number) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/akshitkala/leetcode-practise/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/akshitkala/leetcode-practise/tree/master/0024-swap-nodes-in-pairs) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/akshitkala/leetcode-practise/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/akshitkala/leetcode-practise/tree/master/0138-copy-list-with-random-pointer) |
 | [0142-linked-list-cycle-ii](https://github.com/akshitkala/leetcode-practise/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/akshitkala/leetcode-practise/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/akshitkala/leetcode-practise/tree/master/0160-intersection-of-two-linked-lists) |
