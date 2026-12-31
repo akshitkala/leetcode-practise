@@ -320,4 +320,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/akshitkala/leetcode-practise/tree/master/0148-sort-list) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/akshitkala/leetcode-practise/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
